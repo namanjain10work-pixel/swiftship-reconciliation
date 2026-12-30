@@ -2,7 +2,7 @@
 
 A Java 17 / Spring Boot dashboard for a synthetic November 2026 close. One app serves the UI and JSON API. SQL calculates the money. No API key or sign-in is needed.
 
-[Open the live dashboard](https://swiftship-reconciliation.onrender.com) · [Findings, three diagnoses and both emails](FINDINGS.md)
+[Open the live dashboard](https://swiftship-reconciliation.onrender.com) · [Findings, three diagnoses and both emails](FINDINGS.md) · [Customer handover](CUSTOMER_HANDOVER.md)
 
 ## Run
 
