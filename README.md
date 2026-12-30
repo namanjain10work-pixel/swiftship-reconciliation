@@ -2,7 +2,7 @@
 
 A Java 17 / Spring Boot dashboard for a synthetic November 2026 close. One app serves the UI and JSON API. SQL calculates the money. No API key or sign-in is needed.
 
-[Findings, three diagnoses and both emails](FINDINGS.md)
+[Open the live dashboard](https://swiftship-reconciliation.onrender.com) · [Findings, three diagnoses and both emails](FINDINGS.md)
 
 ## Run
 
@@ -44,3 +44,18 @@ The seed contains 83 ERP rows, 293 webhooks and 87 ledger rows. Four duplicate r
 ## Demo limitations
 
 The seed refreshes on startup. Reviewer data stays in its own database workspace until reset or database cleanup. This sandbox is for synthetic records only. A real deployment would require authentication, retention rules, feed monitoring and approved customer agreements. The free web service may need time to wake on the first visit.
+
+## Trace a broken record
+
+For a local debugging session, open pom.xml in IntelliJ, choose JDK 17 and run SwiftShip.main. Set breakpoints inside Ingestion.normalize, Dashboard.repair and Reconciliation.rebuild. Step through the simulated batch.
+
+| Observation | Where to check | Expected result |
+| --- | --- | --- |
+| ERP sent promised_at | Ingestion.time | due is missing, so the raw row and error go to quarantine |
+| Carrier sent the same scan twice | Ingestion.load | The second normalized ID already exists with identical content |
+| The order is absent | Reconciliation.rebuild | Two unmatched records remain visible, one scan and one invoice |
+| A correction passes validation | Dashboard.repair | Store the new order and retain the original JSON |
+| The bill and delivery now match | impact.sql | Apply the rate difference and Enterprise service credit |
+| An operator escalates | Dashboard.log | Save evidence and show the latest recorded decision |
+
+The unique key is (workspace, source, record ID). Two different invoices on one shipment are a business exception. The same webhook arriving twice is a transport retry. Keeping that distinction prevents a retry from changing the financial result.
