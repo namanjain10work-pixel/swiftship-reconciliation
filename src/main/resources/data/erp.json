@@ -1,0 +1,749 @@
+[
+  {
+    "id": "SS-7101",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 233.00",
+    "value": "$2,103.00",
+    "state": "Active",
+    "due": "02/11/2026 16:00"
+  },
+  {
+    "id": "SS-7102",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 246.00",
+    "value": "$2,206.00",
+    "state": "Active",
+    "due": "2026-11-03T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7103",
+    "carrier": "Relay",
+    "tier": "Enterprise",
+    "rate": "USD 259.00",
+    "value": "$2,309.00",
+    "state": "Active",
+    "due": "04/11/2026 16:00"
+  },
+  {
+    "id": "SS-7104",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 272.00",
+    "value": "$2,412.00",
+    "state": "Active",
+    "due": "2026-11-05T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7105",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 285.00",
+    "value": "$2,515.00",
+    "state": "Active",
+    "due": "06/11/2026 16:00"
+  },
+  {
+    "id": "SS-7106",
+    "carrier": "Northstar",
+    "tier": "Enterprise",
+    "rate": "USD 298.00",
+    "value": "$2,618.00",
+    "state": "Active",
+    "due": "2026-11-07T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7107",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 311.00",
+    "value": "$2,721.00",
+    "state": "Cancelled",
+    "due": "08/11/2026 16:00"
+  },
+  {
+    "id": "SS-7108",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 324.00",
+    "value": "$2,824.00",
+    "state": "Active",
+    "due": "2026-11-09T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7109",
+    "carrier": "Meridian",
+    "tier": "Enterprise",
+    "rate": "USD 337.00",
+    "value": "$2,927.00",
+    "state": "Active",
+    "due": "01/12/2026 16:00"
+  },
+  {
+    "id": "SS-7110",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 350.00",
+    "value": "$3,030.00",
+    "state": "Active",
+    "due": "2026-11-11T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7111",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 363.00",
+    "value": "$3,133.00",
+    "state": "Active",
+    "due": "12/11/2026 16:00"
+  },
+  {
+    "id": "SS-7112",
+    "carrier": "Atlas",
+    "tier": "Enterprise",
+    "rate": "USD 376.00",
+    "value": "$3,236.00",
+    "state": "Active",
+    "due": "2026-11-13T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7113",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 389.00",
+    "value": "$3,339.00",
+    "state": "Active",
+    "due": "14/11/2026 16:00"
+  },
+  {
+    "id": "SS-7114",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 402.00",
+    "value": "$3,442.00",
+    "state": "Active",
+    "due": "2026-11-15T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7115",
+    "carrier": "Relay",
+    "tier": "Enterprise",
+    "rate": "USD 415.00",
+    "value": "$3,545.00",
+    "state": "Active",
+    "due": "16/11/2026 16:00"
+  },
+  {
+    "id": "SS-7116",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 428.00",
+    "value": "$3,648.00",
+    "state": "Active",
+    "due": "2026-11-17T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7117",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 441.00",
+    "value": "$3,751.00",
+    "state": "Active",
+    "due": "18/11/2026 16:00"
+  },
+  {
+    "id": "SS-7118",
+    "carrier": "Northstar",
+    "tier": "Enterprise",
+    "rate": "USD 454.00",
+    "value": "$3,854.00",
+    "state": "Active",
+    "due": "2026-11-30T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7119",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 467.00",
+    "value": "$3,957.00",
+    "state": "Active",
+    "due": "20/11/2026 16:00"
+  },
+  {
+    "id": "SS-7120",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 480.00",
+    "value": "$4,060.00",
+    "state": "Active",
+    "due": "2026-11-21T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7121",
+    "carrier": "Meridian",
+    "tier": "Enterprise",
+    "rate": "USD 493.00",
+    "value": "$4,163.00",
+    "state": "Active",
+    "due": "22/11/2026 16:00"
+  },
+  {
+    "id": "SS-7122",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 506.00",
+    "value": "$4,266.00",
+    "state": "Active",
+    "due": "2026-11-23T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7123",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 519.00",
+    "value": "$4,369.00",
+    "state": "Active",
+    "due": "24/11/2026 16:00"
+  },
+  {
+    "id": "SS-7124",
+    "carrier": "Atlas",
+    "tier": "Enterprise",
+    "rate": "USD 532.00",
+    "value": "$4,472.00",
+    "state": "Active",
+    "due": "2026-11-25T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7125",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 545.00",
+    "value": "$4,575.00",
+    "state": "Active",
+    "due": "26/11/2026 16:00"
+  },
+  {
+    "id": "SS-7126",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 558.00",
+    "value": "$4,678.00",
+    "state": "Active",
+    "due": "2026-11-01T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7127",
+    "carrier": "Relay",
+    "tier": "Enterprise",
+    "rate": "USD 571.00",
+    "value": "$4,781.00",
+    "state": "Active",
+    "due": "01/12/2026 16:00"
+  },
+  {
+    "id": "SS-7128",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 584.00",
+    "value": "$4,884.00",
+    "state": "Active",
+    "due": "2026-11-03T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7129",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 597.00",
+    "value": "$4,987.00",
+    "state": "Cancelled",
+    "due": "04/11/2026 16:00"
+  },
+  {
+    "id": "SS-7130",
+    "carrier": "Northstar",
+    "tier": "Enterprise",
+    "rate": "USD 610.00",
+    "value": "$5,090.00",
+    "state": "Active",
+    "due": "2026-11-05T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7131",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 623.00",
+    "value": "$5,193.00",
+    "state": "Active",
+    "due": "06/11/2026 16:00"
+  },
+  {
+    "id": "SS-7132",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 636.00",
+    "value": "$5,296.00",
+    "state": "Active",
+    "due": "2026-11-07T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7133",
+    "carrier": "Meridian",
+    "tier": "Enterprise",
+    "rate": "USD 649.00",
+    "value": "$5,399.00",
+    "state": "Active",
+    "due": "08/11/2026 16:00"
+  },
+  {
+    "id": "SS-7134",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 662.00",
+    "value": "$5,502.00",
+    "state": "Active",
+    "due": "2026-11-09T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7135",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 675.00",
+    "value": "$5,605.00",
+    "state": "Active",
+    "due": "10/11/2026 16:00"
+  },
+  {
+    "id": "SS-7136",
+    "carrier": "Atlas",
+    "tier": "Enterprise",
+    "rate": "USD 688.00",
+    "value": "$5,708.00",
+    "state": "Active",
+    "due": "2026-11-30T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7137",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 221.00",
+    "value": "$5,811.00",
+    "state": "Active",
+    "due": "12/11/2026 16:00"
+  },
+  {
+    "id": "SS-7138",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 234.00",
+    "value": "$5,914.00",
+    "state": "Active",
+    "due": "2026-11-13T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7139",
+    "carrier": "Relay",
+    "tier": "Enterprise",
+    "rate": "USD 247.00",
+    "value": "$6,017.00",
+    "state": "Active",
+    "due": "14/11/2026 16:00"
+  },
+  {
+    "id": "SS-7140",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 260.00",
+    "value": "$6,120.00",
+    "state": "Active",
+    "due": "2026-11-15T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7141",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 273.00",
+    "value": "$6,223.00",
+    "state": "Active",
+    "due": "16/11/2026 16:00"
+  },
+  {
+    "id": "SS-7142",
+    "carrier": "Northstar",
+    "tier": "Enterprise",
+    "rate": "USD 286.00",
+    "value": "$6,326.00",
+    "state": "Active",
+    "due": "2026-11-17T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7143",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 299.00",
+    "value": "$6,429.00",
+    "state": "Active",
+    "due": "18/11/2026 16:00"
+  },
+  {
+    "id": "SS-7144",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 312.00",
+    "value": "$6,532.00",
+    "state": "Active",
+    "due": "2026-11-19T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7145",
+    "carrier": "Meridian",
+    "tier": "Enterprise",
+    "rate": "USD 325.00",
+    "value": "$6,635.00",
+    "state": "Active",
+    "due": "30/11/2026 16:00"
+  },
+  {
+    "id": "SS-7146",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 338.00",
+    "value": "$6,738.00",
+    "state": "Active",
+    "due": "2026-11-21T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7147",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 351.00",
+    "value": "$6,841.00",
+    "state": "Cancelled",
+    "due": "22/11/2026 16:00"
+  },
+  {
+    "id": "SS-7148",
+    "carrier": "Atlas",
+    "tier": "Enterprise",
+    "rate": "USD 364.00",
+    "value": "$6,944.00",
+    "state": "Active",
+    "due": "2026-11-23T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7149",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 377.00",
+    "value": "$7,047.00",
+    "state": "Active",
+    "due": "24/11/2026 16:00"
+  },
+  {
+    "id": "SS-7150",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 390.00",
+    "value": "$7,150.00",
+    "state": "Active",
+    "due": "2026-11-25T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7151",
+    "carrier": "Relay",
+    "tier": "Enterprise",
+    "rate": "USD 403.00",
+    "value": "$7,253.00",
+    "state": "Active",
+    "due": "26/11/2026 16:00"
+  },
+  {
+    "id": "SS-7152",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 416.00",
+    "value": "$7,356.00",
+    "state": "Active",
+    "due": "2026-11-01T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7153",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 429.00",
+    "value": "$7,459.00",
+    "state": "Active",
+    "due": "02/11/2026 16:00"
+  },
+  {
+    "id": "SS-7154",
+    "carrier": "Northstar",
+    "tier": "Enterprise",
+    "rate": "USD 442.00",
+    "value": "$7,562.00",
+    "state": "Active",
+    "due": "2026-11-30T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7155",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 455.00",
+    "value": "$7,665.00",
+    "state": "Active",
+    "due": "04/11/2026 16:00"
+  },
+  {
+    "id": "SS-7156",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 468.00",
+    "value": "$7,768.00",
+    "state": "Active",
+    "due": "2026-11-05T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7157",
+    "carrier": "Meridian",
+    "tier": "Enterprise",
+    "rate": "USD 481.00",
+    "value": "$7,871.00",
+    "state": "Active",
+    "due": "06/11/2026 16:00"
+  },
+  {
+    "id": "SS-7158",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 494.00",
+    "value": "$7,974.00",
+    "state": "Active",
+    "due": "2026-11-07T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7159",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 507.00",
+    "value": "$8,077.00",
+    "state": "Active",
+    "due": "08/11/2026 16:00"
+  },
+  {
+    "id": "SS-7160",
+    "carrier": "Atlas",
+    "tier": "Enterprise",
+    "rate": "USD 520.00",
+    "value": "$8,180.00",
+    "state": "Active",
+    "due": "2026-11-09T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7161",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 533.00",
+    "value": "$8,283.00",
+    "state": "Active",
+    "due": "10/11/2026 16:00"
+  },
+  {
+    "id": "SS-7162",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 546.00",
+    "value": "$8,386.00",
+    "state": "Active",
+    "due": "2026-11-11T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7163",
+    "carrier": "Relay",
+    "tier": "Enterprise",
+    "rate": "USD 559.00",
+    "value": "$8,489.00",
+    "state": "Active",
+    "due": "30/11/2026 16:00"
+  },
+  {
+    "id": "SS-7164",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 572.00",
+    "value": "$8,592.00",
+    "state": "Active",
+    "due": "2026-11-13T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7165",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 585.00",
+    "value": "$8,695.00",
+    "state": "Active",
+    "due": "14/11/2026 16:00"
+  },
+  {
+    "id": "SS-7166",
+    "carrier": "Northstar",
+    "tier": "Enterprise",
+    "rate": "USD 598.00",
+    "value": "$8,798.00",
+    "state": "Active",
+    "due": "2026-11-15T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7167",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 611.00",
+    "value": "$8,901.00",
+    "state": "Active",
+    "due": "16/11/2026 16:00"
+  },
+  {
+    "id": "SS-7168",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 624.00",
+    "value": "$9,004.00",
+    "state": "Active",
+    "due": "2026-11-17T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7169",
+    "carrier": "Meridian",
+    "tier": "Enterprise",
+    "rate": "USD 637.00",
+    "value": "$9,107.00",
+    "state": "Active",
+    "due": "18/11/2026 16:00"
+  },
+  {
+    "id": "SS-7170",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 650.00",
+    "value": "$9,210.00",
+    "state": "Active",
+    "due": "2026-11-19T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7171",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 663.00",
+    "value": "$9,313.00",
+    "state": "Active",
+    "due": "20/11/2026 16:00"
+  },
+  {
+    "id": "SS-7172",
+    "carrier": "Atlas",
+    "tier": "Enterprise",
+    "rate": "USD 676.00",
+    "value": "$9,416.00",
+    "state": "Active",
+    "due": "2026-11-30T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7173",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 689.00",
+    "value": "$9,519.00",
+    "state": "Active",
+    "due": "22/11/2026 16:00"
+  },
+  {
+    "id": "SS-7174",
+    "carrier": "Northstar",
+    "tier": "Standard",
+    "rate": "USD 222.00",
+    "value": "$9,622.00",
+    "state": "Active",
+    "due": "2026-11-23T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7175",
+    "carrier": "Relay",
+    "tier": "Enterprise",
+    "rate": "USD 235.00",
+    "value": "$9,725.00",
+    "state": "Active",
+    "due": "24/11/2026 16:00"
+  },
+  {
+    "id": "SS-7176",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 248.00",
+    "value": "$9,828.00",
+    "state": "Active",
+    "due": "2026-11-25T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7177",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 261.00",
+    "value": "$9,931.00",
+    "state": "Active",
+    "due": "26/11/2026 16:00"
+  },
+  {
+    "id": "SS-7178",
+    "carrier": "Northstar",
+    "tier": "Enterprise",
+    "rate": "USD 274.00",
+    "value": "$10,034.00",
+    "state": "Active",
+    "due": "2026-11-01T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7179",
+    "carrier": "Relay",
+    "tier": "Standard",
+    "rate": "USD 287.00",
+    "value": "$10,137.00",
+    "state": "Active",
+    "due": "02/11/2026 16:00"
+  },
+  {
+    "id": "SS-7180",
+    "carrier": "Atlas",
+    "tier": "Standard",
+    "rate": "USD 300.00",
+    "value": "$10,240.00",
+    "state": "Active",
+    "due": "2026-11-03T16:00:00+00:00"
+  },
+  {
+    "id": "SS-7101",
+    "carrier": "Meridian",
+    "tier": "Standard",
+    "rate": "USD 233.00",
+    "value": "$2,103.00",
+    "state": "Active",
+    "due": "02/11/2026 16:00"
+  },
+  {
+    "id": "SS-7201",
+    "carrier": "",
+    "tier": "Standard",
+    "rate": "USD 285.00",
+    "value": "$2,515.00",
+    "state": "Active",
+    "due": "06/11/2026 16:00"
+  },
+  {
+    "id": "SS-7202",
+    "carrier": "Northstar",
+    "tier": "Enterprise",
+    "rate": "USD 298.00",
+    "value": "$2,618.00",
+    "state": "Active",
+    "due": "31/11/2026 16:00"
+  }
+]

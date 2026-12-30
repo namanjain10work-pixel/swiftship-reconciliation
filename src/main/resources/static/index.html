@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SwiftShip | Reconciliation</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#142340;font:14px/1.45 Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#10213c;color:white}main,nav{width:min(1200px,94%);margin:auto}
+nav,.flex,.row,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav{min-height:68px;padding:10px 0}.brand{font-size:21px;font-weight:750;letter-spacing:-.7px;display:flex;align-items:center;gap:8px;margin-right:20px}
+nav button{border:none;color:#bfcee6;background:transparent}nav .selected{background:#2a3b56;color:white}
+button,select{font:inherit;font-weight:600;background:white;color:#243657;border:1px solid #d8dfeb;padding:9px 14px;border-radius:8px;cursor:pointer}
+button:hover,select:hover{border-color:#5991f7;color:#2161c2}nav button:hover{color:white}.primary{background:#225be5;color:white;border-color:transparent}.primary:hover{background:#184ac0;color:white}
+.push{margin-left:auto}.row{justify-content:space-between}main{padding:30px 0}h1,h2,p{margin:0}h1{font-size:30px;letter-spacing:-1px}h2{font-size:17px;letter-spacing:-.3px}small,.muted{font-size:13px;color:#61708a}
+section,article,dialog{border:1px solid #dee4ef;border-radius:14px;background:white;box-shadow:0 2px 4px #15315a04;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:20px 0 16px}article{padding:20px}
+.kpi{font-weight:700;font-size:30px;letter-spacing:-1px;margin:8px 0 1px}.hero{background:#154fd6;color:white;border:0;position:relative;overflow:hidden}.hero small{color:#deebff}.hero:after{content:'';position:absolute;width:160px;height:160px;border:1px solid #ffffff38;border-radius:100%;right:-100px;top:24px;box-shadow:0 0 0 13px #ffffff0d,0 0 0 26px #ffffff0d,0 0 0 39px #ffffff0d}
+.pair{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-bottom:16px}
+.bar{display:grid;grid-template-columns:135px 1fr 95px;align-items:center;gap:12px;margin-top:14px;font-size:13px}.track{height:9px;border-radius:5px;background:#eff2f8;overflow:hidden}.fill{height:100%;background:#316bf1;border-radius:6px}.money{text-align:right;font-weight:700}
+.rank{display:flex;align-items:center;gap:14px;margin-top:16px}.num{background:#eaf1ff;color:#194ebc;border-radius:10px;font-weight:bold;padding:8px 12px}
+.pad{padding:18px 20px}.scroll{overflow:auto;border-radius:0 0 14px 14px}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:left}
+td,th{padding:14px 20px;border-top:1px solid #e9edf4}th{font-size:12px;background:#f8fafd;color:#596885}tbody tr{cursor:pointer}tbody tr:hover{background:#f3f7ff}
+.pill{display:inline-block;background:#eff3fa;color:#465973;padding:4px 9px;font-size:12px;font-weight:600;border-radius:6px}.p0{color:#99520a;background:#fff2dd}.p1{color:#ae3251;background:#ffe9ee}.p2{color:#653bb3;background:#f2edff}.p3{color:#0b7067;background:#dcf8f3}
+dialog{width:min(1080px,96%);padding:24px;color:inherit}dialog::backdrop{background:#081a3980}.three{grid-template-columns:repeat(3,1fr)}.three article{background:#f8fafd;overflow-wrap:anywhere}.three p{margin-top:10px}.three small{display:block;margin-top:12px}textarea{width:100%;min-height:240px;padding:14px;font:14px/1.55 monospace}
+#note{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:#132747;color:white;border-radius:10px;padding:12px 20px;z-index:4}#note:empty{display:none}#error{color:#ac2543;margin:12px 0}footer{margin-top:18px}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.pair,.three{grid-template-columns:1fr}.brand{width:100%}nav{gap:3px}.bar{grid-template-columns:118px 1fr 86px;gap:6px}button,select{padding:8px}.kpi{font-size:23px}article{padding:14px}}
+@media(max-width:520px){.grid{gap:8px}.hero{grid-column:1/-1}.grid article:last-child{grid-column:1/-1}h1{font-size:25px}.pad{padding:14px}nav .push{display:none}.actions{gap:6px}.three{display:block}.three article{margin-bottom:8px}}
+</style></head><body>
+<header><nav>
+<div class="brand"><svg width="34" height="31" viewBox="0 0 36 32" aria-hidden="true"><path fill="#5997ff" d="M7 3h28l-5 8H2z"/><path fill="#87dfff" d="M9 13h20l-5 7H4z"/><path fill="#fff" d="M11 22h12l-5 7H6z"/></svg>SwiftShip</div>
+<button onclick="tab('Overview')" class="selected">Overview</button><button onclick="tab('Quarantine')">Quarantine</button><button onclick="tab('Audit log')">Audit log</button>
+<span class="push" style="color:#bcd0ee;font-size:13px">● &nbsp; Demo workspace</span></nav></header>
+<main>
+<div class="row"><div><h1 id="title">Shipment reconciliation</h1><p class="muted">November 2026 close &nbsp; / &nbsp; UTC &nbsp; / &nbsp; USD</p></div>
+<div class="actions"><button onclick="resetDemo()">Reset demo</button><button class="primary" onclick="run({op:'simulate'})">＋ &nbsp; Simulate dirty feed</button></div></div>
+<div id="view" style="margin-top:20px">Loading records…</div>
+<footer class="muted">Synthetic data · Actions apply to this browser only. Approval sends no email. Changing status does not reduce gross exposure.</footer>
+</main>
+<dialog id="modal"><div class="row"><h2 id="heading"></h2><button onclick="el('modal').close()">Close ×</button></div><div id="content"></div><p id="error" role="alert"></p></dialog>
+<div role="status" id="note"></div>
+<script>
+const el=id=>document.getElementById(id)
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const money=x=>(x/100).toLocaleString('en-US',{style:'currency',currency:'USD'})
+let data,page='Overview',axis='type',filters={},timer,busy=false
+function notify(t){el('note').textContent=t;clearTimeout(timer);timer=setTimeout(()=>el('note').textContent='',5000)}
+async function run(change={}){
+ if(busy)return
+ busy=true
+ try{
+ const resp=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json','X-Swift':'1'},body:JSON.stringify({...filters,...change})})
+ if(resp.status===503){busy=false;el("view").textContent="Preparing shipment records…";setTimeout(()=>run(change),1800);return}
+ const result=await resp.json()
+ if(!resp.ok)throw Error(result.detail)
+ data=result
+ el('modal').close()
+ if(change.op==='simulate'){page='Quarantine';notify('Two ERP rows held. One duplicate scan ignored. Rename promised_at to due.')}
+ else if(change.op)notify('Workspace updated')
+ render()
+ }catch(e){if(el('modal').open)el('error').textContent=e.message;else notify(e.message)}
+ finally{busy=false}
+}
+function tab(t){page=t;render()}
+function resetDemo(){if(confirm('Discard all edits and audit entries for this demo session?')){filters={};page='Overview';run({op:'reset'})}}
+function select(k,label,items){
+ return `<select aria-label="${k}" onchange="filters['${k}']=this.value;run()"><option value="">All ${label}</option>${items.map(v=>`<option ${filters[k]===v?'selected':''}>${esc(v)}</option>`).join('')}</select>`
+}
+function table(head,body){
+ return `<div class="scroll"><table><thead><tr>${head.map(x=>'<th>'+x+'</th>').join('')}</tr></thead><tbody>${body||'<tr><td colspan="9">No matching records</td></tr>'}</tbody></table></div>`
+}
+const clickRow=fn=>`<tr tabindex="0" onclick="${fn}" onkeydown="if(event.key==='Enter')${fn}">`
+function render(){
+ const d=data, v=el('view')
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('selected',b.textContent===page))
+ el('title').textContent=page==='Overview'?'Shipment reconciliation':page
+ if(page==='Quarantine'){
+ v.innerHTML='<section><p class="pad">Correct the source JSON and replay it. For renamed ERP fields, change promised_at to due.</p>'+table(['Source','Record','Reason',''],d.quarantine.map((q,i)=>clickRow('edit('+i+')')+`<td>${q.source}</td><td>${esc(JSON.parse(q.raw)?.id)}</td><td style="white-space:normal">${esc(q.reason)}</td><td>Edit & replay ›</td></tr>`).join(''))+'</section>';return}
+ if(page==='Audit log'){
+ v.innerHTML='<section>'+table(['Time (UTC)','Action','Target','Evidence'],d.audit.map((a,i)=>clickRow('audit('+i+')')+`<td>${a.stamp}</td><td>${a.action}</td><td>${esc(JSON.parse(a.evidence).order||a.target)}</td><td>Inspect ›</td></tr>`).join(''))+'</section>';return}
+ const kpi=(name,value,sub,cls='')=>`<article class="${cls}"><b>${name}</b><div class="kpi">${value}</div><small>${sub}</small></article>`
+ const pairs=Object.entries(d.breakdown[axis])
+ v.innerHTML=`<div class="actions">${select('carrier','carriers',d.carriers)}${select('tier','tiers',['Standard','Enterprise','Unknown'])}${select('kind','exceptions',d.types)}<button onclick="filters={};run()">Clear filters</button></div>
+ <div class="grid">
+ ${kpi('Total at risk',money(d.total),d.rows.length+' findings','hero')}
+ ${kpi('SLA breach rate',filters.kind&&filters.kind!==d.types[1]?'—':d.active?(100*d.breaches/d.active).toFixed(1)+'%':'—',filters.kind&&filters.kind!==d.types[1]?'Outside selection':d.breaches+' of '+d.active+' active orders')}
+ ${kpi('Overcharges found',d.over,money(d.breakdown.type[d.types[0]]||0)+' disputed exposure')}
+ ${kpi('Quarantined records',d.quarantine.length,'All feeds · <a href="#" onclick="tab(\'Quarantine\');return false">Review records ↗</a>')}
+ </div>
+ <div class="pair"><article><div class="row"><h2>Exposure by ${axis}</h2><select aria-label="Breakdown" onchange="axis=this.value;render()"><option value="type">Exception</option><option value="carrier" ${axis==='carrier'?'selected':''}>Carrier</option></select></div>
+ ${pairs.map(([k,n])=>`<div class="bar"><span>${esc(k)}</span><div class="track"><div class="fill" style="width:${100*n/(pairs[0][1]||1)}%"></div></div><span class="money">${money(n)}</span></div>`).join('')||'<p>No findings</p>'}</article>
+ <article><h2>Top fixes</h2><small>Ranked by gross exposure addressed</small>
+ ${Object.entries(d.breakdown.fix).filter(x=>x[1]).slice(0,3).map(([k,n],i)=>`<div class="rank"><span class="num">0${i+1}</span>${k}<b class="push">${money(n)}</b></div>`).join('')||'<p>No financial exposure</p>'}</article></div>
+ <section><div class="row pad"><h2>Exception queue &nbsp;<span class="pill">${d.rows.length}</span></h2><small>Highest impact first · Select a row for evidence</small></div>
+ ${table(['Order','Exception','Carrier','Tier','At risk','Status',''],d.rows.map((r,i)=>clickRow('detail('+i+')')+`<td><b>${esc(r.order)}</b></td><td><span class="pill p${d.types.indexOf(r.type)}">${r.type}</span></td><td>${esc(r.carrier)}</td><td>${r.tier}</td><td><b>${money(r.impact)}</b></td><td>${esc(r.status)}</td><td>›</td></tr>`).join(''))}</section>`
+}
+function show(title,html){el('heading').textContent=title;el('content').innerHTML=html;el('error').textContent='';el('modal').showModal()}
+function detail(i){
+ const r=data.rows[i],g=data.groups[r.order],o=g.erp
+ show(r.order+' · '+r.type+' · '+money(r.impact),`
+ <p style="margin-top:16px">${esc(r.why)}</p><div class="grid three">
+ <article><h2>ERP order</h2>${o?`<p>${esc(o.carrier)} · ${o.tier} · ${o.state}</p><small>Promised by</small>${o.due}<small>Contracted rate</small>${money(o.rate)}<small>Order value</small>${money(o.value)}`:'Missing order'}</article>
+ <article><h2>Tracking</h2>${g.tracking.map(e=>`<p><b>${e.status}</b><br>${e.at}<br>${esc(e.id)}</p>`).join('')||'No scans'}</article>
+ <article><h2>Invoices</h2>${g.billing.map(b=>`<p><b>${esc(b.id)} · ${money(b.amount)}</b><br>${b.at}<br>${esc(b.carrier)}</p>`).join('')||'No bills'}</article></div>
+ <div class="actions">${['Approve dispute','Mark resolved','Escalate'].filter(a=>a!=='Approve dispute'||r.type===data.types[0]).map(a=>`<button onclick="run({op:'${a}',key:data.rows[${i}].key})">${a}</button>`).join('')}</div>`)
+}
+function audit(i){show('Audit evidence','<pre style="white-space:pre-wrap">'+esc(JSON.stringify(JSON.parse(data.audit[i].evidence),null,2))+'</pre>')}
+function edit(i){
+ const q=data.quarantine[i]
+ show('Repair '+q.source,`<p class="pad">${esc(q.reason)}</p><textarea aria-label="Source JSON" id="raw"></textarea><button class="primary" onclick="replay(${q.qid})">Replay record</button>`)
+ el('raw').value=JSON.stringify(JSON.parse(q.raw),null,2)
+}
+function replay(qid){try{run({op:'repair',qid,row:JSON.parse(el('raw').value)})}catch(e){el('error').textContent=e.message}}
+run()
+</script></body></html>
